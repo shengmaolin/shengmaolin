@@ -1,8 +1,4 @@
 <!-- Header -->
-<p align="right">
-  <b>English</b> · <a href="./README.zh-CN.md">中文</a>
-</p>
-
 <h1 align="center"><strong>Maolin · 盛茂林</strong></h1>
 
 <p align="center">
@@ -17,6 +13,16 @@
   <a href="https://github.com/shengmaolin"><img src="https://img.shields.io/badge/GitHub-shengmaolin-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:532604872@qq.com"><img src="https://img.shields.io/badge/Email-Say%20hi-94a3b8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/shengmaolin?tab=followers"><img src="https://img.shields.io/github/followers/shengmaolin?style=for-the-badge&logo=github&label=Followers&color=0f172a" alt="Followers"></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shengmaolin/shengmaolin/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shengmaolin/shengmaolin/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/shengmaolin/shengmaolin/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </p>
 
 ---
