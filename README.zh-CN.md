@@ -193,8 +193,8 @@ Git · Github · VS Code · npm
 ## 📈 GitHub 动态
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shengmaolin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shengmaolin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages" height="170">
+  <img src="https://github-stats-extended.vercel.app/api?username=shengmaolin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats" height="170">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shengmaolin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages" height="170">
 </p>
 
 ---
