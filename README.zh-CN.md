@@ -142,7 +142,7 @@ JavaScript · TypeScript · HTML · CSS
 **框架**
 
 <img src="https://skillicons.dev/icons?i=react,vue,angular,jquery,redux" alt="React, Vue, Angular, jQuery, Redux">
-<img src="https://skills.syvixor.com/api/icons?i=antdesign" alt="Ant Design">
+<img src="https://skills.syvixor.com/api/icons?i=antdesign&radius=40" alt="Ant Design">
 
 React（antd / redux / antd-mobile） · Vue（element / vux） · Angular（Nest.js / SSR） · jQuery
 
@@ -158,7 +158,7 @@ Qiankun (single-spa) · Electron · Flutter · Taro · UniApp · WebView · 微�
 **工程化**
 
 <img src="https://skillicons.dev/icons?i=webpack,vite,gulp,rollup,docker,nginx,sentry" alt="Webpack, Vite, Gulp, Rollup, Docker, Nginx, Sentry">
-<img src="https://skills.syvixor.com/api/icons?i=sonarqube" alt="SonarQube">
+<img src="https://skills.syvixor.com/api/icons?i=sonarqube&radius=40" alt="SonarQube">
 
 Webpack · Vite · Gulp · Rollup · Docker（CI/CD）· Nginx · SonarQube · Sentry
 
@@ -178,7 +178,7 @@ ECharts · QuickChart · Handsontable
 
 **AI Coding**
 
-<img src="https://skills.syvixor.com/api/icons?i=cursor, codex" alt="Cursor, Codex">
+<img src="https://skills.syvixor.com/api/icons?i=cursor,codex&radius=40" alt="Cursor, Codex">
 
 Cursor / Codex，用于研发、测试、排障和代码审核，并落地团队级 AI Skill。
 
