@@ -1,4 +1,8 @@
 <!-- Header -->
+<p align="right">
+  <b>English</b> · <a href="./README.zh-CN.md">中文</a>
+</p>
+
 <h1 align="center"><strong>Maolin · 盛茂林</strong></h1>
 
 <p align="center">
