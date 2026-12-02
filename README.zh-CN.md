@@ -141,24 +141,30 @@ JavaScript · TypeScript · HTML · CSS
 
 **框架**
 
-<img src="https://skillicons.dev/icons?i=react,vue,angular,jquery,redux" alt="React, Vue, Angular, jQuery, Redux">
-<img src="https://skills.syvixor.com/api/icons?i=antdesign&radius=40" alt="Ant Design">
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,angular,jquery,redux" alt="React, Vue, Angular, jQuery, Redux">&nbsp;&nbsp;
+  <img src="https://skills.syvixor.com/api/icons?i=antdesign&radius=40" alt="Ant Design">
+</p>
 
 React（antd / redux / antd-mobile） · Vue（element / vux） · Angular（Nest.js / SSR） · jQuery
 
 **微前端 / 跨端**
 
-<img src="https://skillicons.dev/icons?i=electron,flutter" alt="Electron, Flutter">
-<img src="https://gw.alipayobjects.com/zos/bmw-prod/8a74c1d3-16f3-4719-be63-15e467a68a24/km0cv8vn_w500_h500.png" alt="qiankun" width="48" height="48">
-<img src="https://qiniu-web-assets.dcloud.net.cn/unidoc/zh/icon.png?v=1556263038788" alt="UniApp" width="48" height="48">
-<img src="https://cdn.simpleicons.org/wechat/07C160" alt="微信" width="48" height="48">
+<p>
+  <img src="https://skillicons.dev/icons?i=electron,flutter" alt="Electron, Flutter">&nbsp;&nbsp;
+  <img src="https://gw.alipayobjects.com/zos/bmw-prod/8a74c1d3-16f3-4719-be63-15e467a68a24/km0cv8vn_w500_h500.png" alt="qiankun" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://qiniu-web-assets.dcloud.net.cn/unidoc/zh/icon.png?v=1556263038788" alt="UniApp" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/wechat/07C160" alt="微信" width="48" height="48">
+</p>
 
 Qiankun (single-spa) · Electron · Flutter · Taro · UniApp · WebView · 微信小程序（wxs）
 
 **工程化**
 
-<img src="https://skillicons.dev/icons?i=webpack,vite,gulp,rollup,docker,nginx,sentry" alt="Webpack, Vite, Gulp, Rollup, Docker, Nginx, Sentry">
-<img src="https://skills.syvixor.com/api/icons?i=sonarqube&radius=40" alt="SonarQube">
+<p>
+  <img src="https://skillicons.dev/icons?i=webpack,vite,gulp,rollup,docker,nginx,sentry" alt="Webpack, Vite, Gulp, Rollup, Docker, Nginx, Sentry">&nbsp;&nbsp;
+  <img src="https://skills.syvixor.com/api/icons?i=sonarqube&radius=40" alt="SonarQube">
+</p>
 
 Webpack · Vite · Gulp · Rollup · Docker（CI/CD）· Nginx · SonarQube · Sentry
 
@@ -170,9 +176,11 @@ Node.js · Nest.js · Next.js · WebSocket · Redis · MySQL / MongoDB
 
 **数据 / 可视化**
 
-<img src="https://cdn.simpleicons.org/apacheecharts/AA344D" alt="ECharts" width="48" height="48">
-<img src="https://quickchart.io/apple-touch-icon.png" alt="QuickChart" width="48" height="48">
-<img src="https://handsontable.com/favicon/favicon.ico" alt="Handsontable" width="48" height="48">
+<p>
+  <img src="https://cdn.simpleicons.org/apacheecharts/AA344D" alt="ECharts" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://quickchart.io/apple-touch-icon.png" alt="QuickChart" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://handsontable.com/favicon/favicon.ico" alt="Handsontable" width="48" height="48">
+</p>
 
 ECharts · QuickChart · Handsontable
 
