@@ -36,13 +36,15 @@
 ```typescript
 const maolin = {
   location: "Shanghai, China",
-  focus: ["frontend engineering", "component systems", "web architecture"],
-  stack: ["TypeScript", "Vue", "React", "Node.js"],
+  focus: ["frontend engineering", "micro-frontend & cross-platform", "component systems", "performance & quality"],
+  stack: ["JavaScript", "TypeScript", "React", "Vue", "Angular", "Node.js"],
   motto: "I can, I can, I can",
   howIWork: () =>
     "Ship clear UI, keep the architecture honest, and write things others can maintain.",
 };
 ```
+
+10+ years of experience across frontend architecture, micro-frontends, full-stack work, and team leadership — also using AI to speed up development, testing, and troubleshooting.
 
 ---
 
@@ -120,15 +122,66 @@ A collection of React demos for exploring component patterns, state, and UI comp
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,bash" alt="JavaScript, TypeScript, HTML, CSS, Bash">
+<img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="JavaScript, TypeScript, HTML, CSS">
 
-**Frontend & web**
+JavaScript · TypeScript · HTML · CSS
 
-<img src="https://skillicons.dev/icons?i=vue,react,nodejs,webpack,vite,tailwind" alt="Vue, React, Node.js, Webpack, Vite, Tailwind">
+**Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,angular,jquery,redux" alt="React, Vue, Angular, jQuery, Redux">&nbsp;&nbsp;
+  <img src="https://skills.syvixor.com/api/icons?i=antdesign&radius=40" alt="Ant Design">
+</p>
+
+React (antd / redux / antd-mobile) · Vue (element / vux) · Angular (Nest.js / SSR) · jQuery
+
+**Micro-frontend / cross-platform**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=electron,flutter" alt="Electron, Flutter">&nbsp;&nbsp;
+  <img src="https://gw.alipayobjects.com/zos/bmw-prod/8a74c1d3-16f3-4719-be63-15e467a68a24/km0cv8vn_w500_h500.png" alt="qiankun" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://qiniu-web-assets.dcloud.net.cn/unidoc/zh/icon.png?v=1556263038788" alt="UniApp" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/wechat/07C160" alt="WeChat" width="48" height="48">
+</p>
+
+Qiankun (single-spa) · Electron · Flutter · Taro · UniApp · WebView · WeChat Mini Program (wxs)
+
+**Engineering**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=webpack,vite,gulp,rollup,docker,nginx,sentry" alt="Webpack, Vite, Gulp, Rollup, Docker, Nginx, Sentry">&nbsp;&nbsp;
+  <img src="https://skills.syvixor.com/api/icons?i=sonarqube&radius=40" alt="SonarQube">
+</p>
+
+Webpack · Vite · Gulp · Rollup · Docker (CI/CD) · Nginx · SonarQube · Sentry
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,redis,mysql,mongodb" alt="Node.js, Nest.js, Next.js, Redis, MySQL, MongoDB">
+
+Node.js · Nest.js · Next.js · WebSocket · Redis · MySQL / MongoDB
+
+**Data / visualization**
+
+<p>
+  <img src="https://cdn.simpleicons.org/apacheecharts/AA344D" alt="ECharts" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://quickchart.io/apple-touch-icon.png" alt="QuickChart" width="48" height="48">&nbsp;&nbsp;
+  <img src="https://handsontable.com/favicon/favicon.ico" alt="Handsontable" width="48" height="48">
+</p>
+
+ECharts · QuickChart · Handsontable
+
+**AI Coding**
+
+<img src="https://skills.syvixor.com/api/icons?i=cursor,codex&radius=40" alt="Cursor, Codex">
+
+Cursor / Codex for development, testing, troubleshooting, and code review, plus team-level AI Skills.
 
 **Platforms & tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Git, GitHub, VS Code, npm">
+
+Git · Github · VS Code · npm
 
 ---
 

@@ -37,7 +37,7 @@
 const maolin = {
   location: "上海，中国",
   focus: ["前端工程", "微前端与跨端", "组件体系", "性能与质量"],
-  stack: ["TypeScript", "React", "Vue", "Angular", "Node.js"],
+  stack: ["JavaScript", "TypeScript", "React", "Vue", "Angular", "Node.js"],
   motto: "I can, I can, I can",
   howIWork: () =>
     "把界面做清楚，把架构做诚实，写出别人也能维护的代码。",
