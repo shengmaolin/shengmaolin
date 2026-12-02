@@ -36,13 +36,15 @@
 ```typescript
 const maolin = {
   location: "上海，中国",
-  focus: ["前端工程", "组件体系", "Web 架构"],
-  stack: ["TypeScript", "Vue", "React", "Node.js"],
+  focus: ["前端工程", "微前端与跨端", "组件体系", "性能与质量"],
+  stack: ["TypeScript", "React", "Vue", "Angular", "Node.js"],
   motto: "I can, I can, I can",
   howIWork: () =>
     "把界面做清楚，把架构做诚实，写出别人也能维护的代码。",
 };
 ```
+
+10 年以上经验。做过前端架构、微前端、全栈和团队管理，也用 AI 把研发、测试和排障做快。
 
 ---
 
@@ -116,19 +118,75 @@ React Demo 合集，用于探索组件模式、状态与 UI 组合。<br><br>
 
 ---
 
+## 💪 个人优势
+
+| 方向 | 说明 |
+|:--|:--|
+| **前端核心** | 扎实的 HTML / CSS / JavaScript 功底，精通 React、Vue、Angular。多次从 0 到 1 搭建业务系统并做性能优化，覆盖酒店数字化服务、内容管理、供应链中台和自助收银。 |
+| **微前端与跨端** | 熟练使用 Qiankun。覆盖 Web、App、小程序、H5、Electron，并落地 Web PC、Web Mobile、App、微信四端统一访问。 |
+| **工程化与质量** | 搭建脚手架和公共组件体系：Mulan UI 兼容 React / Vue / Angular，Figment 图标库支持设计稿自动同步，并自研 svg2ttf。推进 SonarQube、Sentry 和研发规范，也从 0 到 1 做过监控与代码质量平台。 |
+| **性能优化** | 构建体积 ≤ 1 MB，首屏加载 ≤ 2 s，单元测试覆盖率 85%，骨架屏覆盖率 80%。 |
+| **全栈与 AI** | 熟悉 Node.js（Nest.js / Next.js）和 Redis。深度使用 Cursor / Codex 做研发、测试、排障和代码审核，并落地 Submit PR、Check PR、Copy Skill、Push Jira 等团队级 AI Skill。也完成过 AI 作文批改和 AI 营销视频的方案与上线。 |
+| **团队管理** | 6 年管理经验，最多带领 10+ 人前端团队。负责进度管控、需求拆解和跨团队协作，保障高质量按期交付；组织技术分享，并沉淀架构、接口和规范文档。 |
+
+---
+
 ## 🛠️ 技术栈
 
 **语言**
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,bash" alt="JavaScript, TypeScript, HTML, CSS, Bash">
+<img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="JavaScript, TypeScript, HTML, CSS">
 
-**前端与 Web**
+JavaScript · TypeScript · HTML · CSS
 
-<img src="https://skillicons.dev/icons?i=vue,react,nodejs,webpack,vite,tailwind" alt="Vue, React, Node.js, Webpack, Vite, Tailwind">
+**框架**
+
+<img src="https://skillicons.dev/icons?i=react,vue,angular,jquery,redux" alt="React, Vue, Angular, jQuery, Redux">
+<img src="https://skills.syvixor.com/api/icons?i=antdesign" alt="Ant Design">
+
+React（antd / redux / antd-mobile） · Vue（element / vux） · Angular（Nest.js / SSR） · jQuery
+
+**微前端 / 跨端**
+
+<img src="https://skillicons.dev/icons?i=electron,flutter" alt="Electron, Flutter">
+<img src="https://gw.alipayobjects.com/zos/bmw-prod/8a74c1d3-16f3-4719-be63-15e467a68a24/km0cv8vn_w500_h500.png" alt="qiankun" width="48" height="48">
+<img src="https://qiniu-web-assets.dcloud.net.cn/unidoc/zh/icon.png?v=1556263038788" alt="UniApp" width="48" height="48">
+<img src="https://cdn.simpleicons.org/wechat/07C160" alt="微信" width="48" height="48">
+
+Qiankun (single-spa) · Electron · Flutter · Taro · UniApp · WebView · 微信小程序（wxs）
+
+**工程化**
+
+<img src="https://skillicons.dev/icons?i=webpack,vite,gulp,rollup,docker,nginx,sentry" alt="Webpack, Vite, Gulp, Rollup, Docker, Nginx, Sentry">
+<img src="https://skills.syvixor.com/api/icons?i=sonarqube" alt="SonarQube">
+
+Webpack · Vite · Gulp · Rollup · Docker（CI/CD）· Nginx · SonarQube · Sentry
+
+**服务端**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,redis,mysql,mongodb" alt="Node.js, Nest.js, Next.js, Redis, MySQL, MongoDB">
+
+Node.js · Nest.js · Next.js · WebSocket · Redis · MySQL / MongoDB
+
+**数据 / 可视化**
+
+<img src="https://cdn.simpleicons.org/apacheecharts/AA344D" alt="ECharts" width="48" height="48">
+<img src="https://quickchart.io/apple-touch-icon.png" alt="QuickChart" width="48" height="48">
+<img src="https://handsontable.com/favicon/favicon.ico" alt="Handsontable" width="48" height="48">
+
+ECharts · QuickChart · Handsontable
+
+**AI Coding**
+
+<img src="https://skills.syvixor.com/api/icons?i=cursor, codex" alt="Cursor, Codex">
+
+Cursor / Codex，用于研发、测试、排障和代码审核，并落地团队级 AI Skill。
 
 **平台与工具**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Git, GitHub, VS Code, npm">
+
+Git · Github · VS Code · npm
 
 ---
 
