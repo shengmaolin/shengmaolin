@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=I+build+interfaces+people+actually+use;Vue+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Frontend+Engineering;Shanghai+%E2%80%94+I+can%2C+I+can%2C+I+can" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Frontend+engineering+%C3%97+AI+Native;AI-accelerated+build%2C+test%2C+and+debug" alt="Typing intro">
 </p>
 
 <p align="center">
@@ -40,11 +40,11 @@ const maolin = {
   stack: ["JavaScript", "TypeScript", "React", "Vue", "Angular", "Node.js"],
   motto: "I can, I can, I can",
   howIWork: () =>
-    "Ship clear UI, keep the architecture honest, and write things others can maintain.",
+    "Make the business clear, keep the architecture honest, and write things others can maintain.",
 };
 ```
 
-10+ years of experience across frontend architecture, micro-frontends, full-stack work, and team leadership — also using AI to speed up development, testing, and troubleshooting.
+13 years in frontend architecture and team leadership — driving micro-frontend rewrites, multi-platform convergence, and component libraries, with engineering and AI accelerating delivery.
 
 ---
 

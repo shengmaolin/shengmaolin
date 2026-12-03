@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=%E5%81%9A%E4%BA%BA%E4%BB%AC%E7%9C%9F%E6%AD%A3%E4%BC%9A%E7%94%A8%E7%9A%84%E7%95%8C%E9%9D%A2;Vue+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B;%E4%B8%8A%E6%B5%B7+%E2%80%94+I+can%2C+I+can%2C+I+can" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B+%C3%97+AI+Native;%E7%94%A8+AI+%E5%8A%A0%E9%80%9F%E7%A0%94%E5%8F%91%E3%80%81%E6%B5%8B%E8%AF%95%E4%B8%8E%E6%8E%92%E9%9A%9C;%E4%B8%8A%E6%B5%B7+%E2%80%94+I+can%2C+I+can%2C+I+can" alt="Typing intro">
 </p>
 
 <p align="center">
@@ -40,11 +40,11 @@ const maolin = {
   stack: ["JavaScript", "TypeScript", "React", "Vue", "Angular", "Node.js"],
   motto: "I can, I can, I can",
   howIWork: () =>
-    "把界面做清楚，把架构做诚实，写出别人也能维护的代码。",
+    "把业务做清楚，把架构做诚实，写出别人也能维护的代码。",
 };
 ```
 
-10 年以上经验。做过前端架构、微前端、全栈和团队管理，也用 AI 把研发、测试和排障做快。
+13 年前端架构与团队管理经验，主导微前端重构、多端融合及组件库建设，以工程化与 AI 提效驱动交付。
 
 ---
 
