@@ -6,7 +6,7 @@
 <h1 align="center"><strong>Maolin · 盛茂林</strong></h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=200&section=header&text=Maolin&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Frontend%20engineering%20%C2%B7%20Web%20architecture%20%C2%B7%20Shipping%20UI&descAlignY=62&descSize=16" alt="Maolin" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=200&section=header&text=Maolin&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Frontend%20engineering%20%C2%B7%20Web%20architecture%20%C2%B7%20AI%20Native&descAlignY=62&descSize=16" alt="Maolin" width="100%">
 </p>
 
 <p align="center">
