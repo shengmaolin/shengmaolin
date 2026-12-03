@@ -15,7 +15,7 @@
 |:--|:--|:--|:--|
 | About | About me | 关于我 | [`about`](../about/SKILL.md) |
 | Projects | AI projects | AI 项目 | [`projects`](../projects/SKILL.md) · [projects.md](../projects/projects.md) |
-| Strengths | （英文版可省略） | 个人优势 | [`strengths`](../strengths/SKILL.md) |
+| Strengths | Strengths | 个人优势 | [`strengths`](../strengths/SKILL.md) |
 | Stack | Tech stack | 技术栈 | [`stack`](../stack/SKILL.md) |
 | Activity | GitHub activity | GitHub 动态 | [`activity`](../activity/SKILL.md) |
 | Experience | （可选） | 工作经历 | [`experience`](../experience/SKILL.md) · [experience.md](../experience/experience.md) |

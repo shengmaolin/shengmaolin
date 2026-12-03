@@ -122,11 +122,11 @@ React Demo 合集，用于探索组件模式、状态与 UI 组合。<br><br>
 
 | 方向 | 说明 |
 |:--|:--|
+| **全栈与 AI** | 熟悉 Node.js（Nest.js / Next.js）和 Redis。深度使用 Cursor / Codex 做研发、测试、排障和代码审核，并落地 Submit PR、Check PR、Copy Skill、Push Jira 等团队级 AI Skill。也完成过 AI 作文批改和 AI 营销视频的方案与上线。 |
 | **前端核心** | 扎实的 HTML / CSS / JavaScript 功底，精通 React、Vue、Angular。多次从 0 到 1 搭建业务系统并做性能优化，覆盖酒店数字化服务、内容管理、供应链中台和自助收银。 |
 | **微前端与跨端** | 熟练使用 Qiankun。覆盖 Web、App、小程序、H5、Electron，并落地 Web PC、Web Mobile、App、微信四端统一访问。 |
 | **工程化与质量** | 搭建脚手架和公共组件体系：Mulan UI 兼容 React / Vue / Angular，Figment 图标库支持设计稿自动同步，并自研 svg2ttf。推进 SonarQube、Sentry 和研发规范，也从 0 到 1 做过监控与代码质量平台。 |
 | **性能优化** | 构建体积 ≤ 1 MB，首屏加载 ≤ 2 s，单元测试覆盖率 85%，骨架屏覆盖率 80%。 |
-| **全栈与 AI** | 熟悉 Node.js（Nest.js / Next.js）和 Redis。深度使用 Cursor / Codex 做研发、测试、排障和代码审核，并落地 Submit PR、Check PR、Copy Skill、Push Jira 等团队级 AI Skill。也完成过 AI 作文批改和 AI 营销视频的方案与上线。 |
 | **团队管理** | 6 年管理经验，最多带领 10+ 人前端团队。负责进度管控、需求拆解和跨团队协作，保障高质量按期交付；组织技术分享，并沉淀架构、接口和规范文档。 |
 
 ---

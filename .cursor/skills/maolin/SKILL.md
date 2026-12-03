@@ -25,7 +25,7 @@ Motto：`I can, I can, I can`。细则按下方子 Skill 分治，避免在本�
 |:--|:--|
 | About me / 关于我、人设与原则 | [`about`](../about/SKILL.md) |
 | AI projects / AI 项目、公开仓库卡片 | [`projects`](../projects/SKILL.md) |
-| 个人优势、质量门槛 | [`strengths`](../strengths/SKILL.md) |
+| Strengths / 个人优势、质量门槛 | [`strengths`](../strengths/SKILL.md) |
 | Tech stack / 技术栈、选型 | [`stack`](../stack/SKILL.md) |
 | GitHub activity / 动态、视觉主题 | [`activity`](../activity/SKILL.md) |
 | 工作经历、简历事实 | [`experience`](../experience/SKILL.md) |

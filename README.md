@@ -118,6 +118,19 @@ A collection of React demos for exploring component patterns, state, and UI comp
 
 ---
 
+## 💪 Strengths
+
+| Focus | Notes |
+|:--|:--|
+| **Full-stack & AI** | Comfortable with Node.js (Nest.js / Next.js) and Redis. Deep use of Cursor / Codex for development, testing, troubleshooting, and code review; shipped team-level AI Skills such as Submit PR, Check PR, Copy Skill, and Push Jira. Also delivered AI essay grading and AI marketing video solutions to production. |
+| **Frontend core** | Solid HTML / CSS / JavaScript; proficient in React, Vue, and Angular. Built multiple business systems from 0 to 1 with performance work across hotel digital services, content management, supply-chain mid-platforms, and self-checkout. |
+| **Micro-frontend & cross-platform** | Hands-on with Qiankun. Covers Web, App, mini programs, H5, and Electron; delivered unified access across Web PC, Web Mobile, App, and WeChat. |
+| **Engineering & quality** | Scaffolding and shared component systems: Mulan UI for React / Vue / Angular, Figment icon library with design-sync, and a custom svg2ttf. Drove SonarQube, Sentry, and engineering standards; built monitoring and code-quality platforms from 0 to 1. |
+| **Performance** | Bundle ≤ 1 MB; first paint ≤ 2 s; unit-test coverage 85%; skeleton-screen coverage 80%. |
+| **Team leadership** | 6 years in management, leading frontend teams of up to 10+. Owned delivery cadence, requirement breakdown, and cross-team collaboration; ran tech sharing and documented architecture, APIs, and standards. |
+
+---
+
 ## 🛠️ Tech stack
 
 **Languages**
