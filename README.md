@@ -31,7 +31,7 @@
 
 ---
 
-## 🧠 About me
+## 👨‍💻 About me
 
 ```typescript
 const maolin = {
@@ -48,9 +48,28 @@ const maolin = {
 
 ---
 
-## 🤖 AI projects
+## ✨ Projects
 
 <!-- PROJECTS:START -->
+### 🤖 AI & Skills
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-readme">📑 blog-readme</a></h3>
+Keeps the blog repo root README article index in sync: reverse chronological, <code>YYYY-MM · title</code>, covering add / move / delete.<br><br>
+<img src="https://img.shields.io/badge/Cursor-Skill-0f172a?style=flat-square" alt="Cursor Skill">
+<img src="https://img.shields.io/badge/README-Index-38bdf8?style=flat-square" alt="README Index">
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-write">✍️ blog-write</a></h3>
+End-to-end personal blog Skill: pick the genre, draft from templates, drop assets into <code>YYYY/MM/</code>, and publish to the index via blog-readme.<br><br>
+<img src="https://img.shields.io/badge/Cursor-Skill-0f172a?style=flat-square" alt="Cursor Skill">
+<img src="https://img.shields.io/badge/Blog-Write-38bdf8?style=flat-square" alt="Blog Write">
+</td>
+</tr>
+</table>
+
 ### 🚀 Industry & product
 
 <table>

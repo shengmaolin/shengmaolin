@@ -31,7 +31,7 @@
 
 ---
 
-## 🧠 关于我
+## 👨‍💻 关于我
 
 ```typescript
 const maolin = {
@@ -48,9 +48,28 @@ const maolin = {
 
 ---
 
-## 🤖 AI 项目
+## ✨ 项目
 
 <!-- PROJECTS:START -->
+### 🤖 AI & Skills
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-readme">📑 blog-readme</a></h3>
+维护博客仓库根目录 README 文章索引：时间倒序、<code>YYYY-MM · 标题</code>、同步文章新增 / 移动 / 删除。<br><br>
+<img src="https://img.shields.io/badge/Cursor-Skill-0f172a?style=flat-square" alt="Cursor Skill">
+<img src="https://img.shields.io/badge/README-Index-38bdf8?style=flat-square" alt="README Index">
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-write">✍️ blog-write</a></h3>
+个人博客全流程 Skill：判断文体、按模板起草、资源落盘到 <code>YYYY/MM/</code>，并按 blog-readme 上架索引。<br><br>
+<img src="https://img.shields.io/badge/Cursor-Skill-0f172a?style=flat-square" alt="Cursor Skill">
+<img src="https://img.shields.io/badge/Blog-Write-38bdf8?style=flat-square" alt="Blog Write">
+</td>
+</tr>
+</table>
+
 ### 🚀 行业与产品
 
 <table>
