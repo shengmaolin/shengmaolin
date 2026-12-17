@@ -1,23 +1,21 @@
----
-name: projects
-description: >-
-  Maolin（盛茂林）公开项目清单：Front-end Engineering、YH Components、Demos、zero.github.io、blogs、Vue2 Learn、React Demos。
-  在写 README「AI projects / AI 项目」、项目卡片、仓库介绍，或需要准确引用其开源/演示项目时使用。
----
+# Projects / 项目
 
-# Maolin · AI 项目（Projects）
+对应 README 区块：`Projects` / `项目`。明细表见 [projects-detail.md](projects-detail.md)。
 
-对应 README 区块：`AI projects` / `AI 项目`。父级索引见 [`maolin`](../maolin/SKILL.md)。明细表见 [projects.md](projects.md)。
-
-## 何时启用
+## 何时使用
 
 - 撰写 / 同步双语 README 项目卡片
 - 个人站点、作品集、仓库简介需要项目列表
-- 核对项目分类（行业与产品 / 学习与写作）与 badge
-
----
+- 核对项目分类（AI & Skills / 行业与产品 / 学习与写作）与 badge
 
 ## 分类总览
+
+### AI & Skills
+
+| Skill | 一句话 |
+|:--|:--|
+| [blog-readme](https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-readme) | 维护博客仓库根目录 README 文章索引：时间倒序、`YYYY-MM · 标题`、同步新增 / 移动 / 删除 |
+| [blog-write](https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-write) | 个人博客全流程 Skill：判断文体、按模板起草、资源落盘到 `YYYY/MM/`，并按 blog-readme 上架索引 |
 
 ### 行业与产品（Industry & product）
 
@@ -38,15 +36,14 @@ description: >-
 
 全部仓库：https://github.com/shengmaolin?tab=repositories
 
----
-
 ## README 写法
 
 1. 用 `<!-- PROJECTS:START -->` … `<!-- PROJECTS:END -->` 包裹卡片区，便于同步。
 2. EN / ZH 表格结构对齐；文案语义一致，中文可略详。
 3. 分类标题：
+   - EN / ZH 共用：`### 🤖 AI & Skills`
    - EN：`### 🚀 Industry & product` / `### 💚 Learning & writing`
    - ZH：`### 🚀 行业与产品` / `### 💚 学习与写作`
 4. 文末链到全部仓库；勿编造未列出的 star / 技术栈。
 
-任职项目（迪士尼 HMH、永辉中台等）不在本 Skill，见 [`experience`](../experience/SKILL.md)。
+任职项目（迪士尼 HMH、永辉中台等）不在本文件，见 [experience.md](experience.md)。

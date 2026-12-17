@@ -1,21 +1,12 @@
----
-name: strengths
-description: >-
-  Maolin（盛茂林）个人优势与质量门槛：全栈与 AI、前端核心、微前端与跨端、工程化、性能指标（≤1MB / ≤2s / 单测 85% / 骨架屏 80%）、团队管理。
-  在写 README「个人优势 / Strengths」、能力自评、面试优势陈述，或对照其质量门禁做交付/审查时使用。
----
+# Strengths / 个人优势
 
-# Maolin · 个人优势（Strengths）
+对应 README 区块：`Strengths` / `个人优势`（双语必同步）。
 
-对应 README 区块：`Strengths` / `个人优势`（双语必同步）。父级索引见 [`maolin`](../maolin/SKILL.md)。
-
-## 何时启用
+## 何时使用
 
 - 撰写 / 更新 `README.md`「Strengths」与 `README.zh-CN.md`「个人优势」
 - 面试优势、能力摘要、质量门禁对齐
 - 代码审查或交付需对照性能 / 工程化门槛时
-
----
 
 ## 优势表
 
@@ -30,8 +21,6 @@ description: >-
 | **性能优化** | **Performance** | 构建体积 ≤ 1 MB，首屏加载 ≤ 2 s，单元测试覆盖率 85%，骨架屏覆盖率 80%。 | Bundle ≤ 1 MB; first paint ≤ 2 s; unit-test coverage 85%; skeleton-screen coverage 80%. |
 | **团队管理** | **Team leadership** | 6 年管理经验，最多带领 10+ 人前端团队。负责进度管控、需求拆解和跨团队协作，保障高质量按期交付；组织技术分享，并沉淀架构、接口和规范文档。 | 6 years in management, leading frontend teams of up to 10+. Owned delivery cadence, requirement breakdown, and cross-team collaboration; ran tech sharing and documented architecture, APIs, and standards. |
 
----
-
 ## README 写法
 
 | 项 | 约定 |
@@ -40,6 +29,6 @@ description: >-
 | ZH 标题 | `## 💪 个人优势` |
 | 位置 | Projects 之后、Tech stack / 技术栈 之前 |
 | 版式 | Markdown 表：Focus \| Notes（EN）/ 方向 \| 说明（ZH） |
-| 专有名 | Mulan UI / Figment / svg2ttf 事实出处也可对照 [`experience`](../experience/SKILL.md) |
+| 专有名 | Mulan UI / Figment / svg2ttf 事实出处也可对照 [experience.md](experience.md) |
 
-技术选型清单见 [`stack`](../stack/SKILL.md)；人设原则见 [`about`](../about/SKILL.md)。
+技术选型见 [stack.md](stack.md)；人设原则见 [about.md](about.md)。

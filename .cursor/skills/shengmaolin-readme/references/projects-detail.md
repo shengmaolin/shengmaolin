@@ -1,6 +1,24 @@
 # Maolin 公开项目明细
 
-与 SKILL.md 分类对应。更新 README 项目卡片时先改本文件，再同步 EN / ZH。
+与 [projects.md](projects.md) 分类对应。更新 README 项目卡片时先改本文件，再同步 EN / ZH。
+
+---
+
+## AI & Skills
+
+### blog-readme
+
+- **链接：** https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-readme
+- **EN：** Keeps the blog repo root README article index in sync: reverse chronological, `YYYY-MM · title`, covering add / move / delete.
+- **ZH：** 维护博客仓库根目录 README 文章索引：时间倒序、`YYYY-MM · 标题`、同步文章新增 / 移动 / 删除。
+- **Badges：** Cursor Skill · README Index
+
+### blog-write
+
+- **链接：** https://github.com/shengmaolin/blogs/tree/master/.cursor/skills/blog-write
+- **EN：** End-to-end personal blog Skill: pick the genre, draft from templates, drop assets into `YYYY/MM/`, and publish to the index via blog-readme.
+- **ZH：** 个人博客全流程 Skill：判断文体、按模板起草、资源落盘到 `YYYY/MM/`，并按 blog-readme 上架索引。
+- **Badges：** Cursor Skill · Blog Write
 
 ---
 

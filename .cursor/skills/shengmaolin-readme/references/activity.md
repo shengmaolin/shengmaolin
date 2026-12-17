@@ -1,21 +1,12 @@
----
-name: activity
-description: >-
-  Maolin（盛茂林）GitHub 动态与个人页视觉约定：contribution snake、stats 卡片、主题色 slate/sky、页脚链接。
-  在写 README「GitHub activity / GitHub 动态」、维护个人页装饰区块或统一视觉主题时使用。
----
+# Activity / GitHub 动态
 
-# Maolin · GitHub 动态（Activity）
+对应 README 区块：`GitHub activity` / `GitHub 动态`。
 
-对应 README 区块：`GitHub activity` / `GitHub 动态`。父级索引见 [`maolin`](../maolin/SKILL.md)。
-
-## 何时启用
+## 何时使用
 
 - 撰写 / 同步双语 README 动态与页脚
 - 调整 contribution snake、stats、capsule-render 等装饰
 - 统一个人页视觉主题色或页脚链接
-
----
 
 ## 账号与资源
 
@@ -30,8 +21,6 @@ description: >-
 
 Stats 常用参数：`theme=tokyonight` · `hide_border=true` · `bg_color=0f172a`
 
----
-
 ## 视觉约定
 
 | 项 | 值 |
@@ -42,9 +31,7 @@ Stats 常用参数：`theme=tokyonight` · `hide_border=true` · `bg_color=0f172
 | Footer disclaimer | EN: Projects shared as-is… / ZH: 项目按现状提供… |
 | 页脚链接 | GitHub · Email · Repositories（中文「仓库」） |
 
-联系方式见 [`maolin/reference.md`](../maolin/reference.md)。人设文案见 [`about`](../about/SKILL.md)。
-
----
+联系见 [reference.md](reference.md)。人设文案见 [about.md](about.md)。
 
 ## README 写法
 
