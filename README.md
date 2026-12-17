@@ -213,7 +213,7 @@ Cursor / Codex for development, testing, troubleshooting, and code review, plus 
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Git, GitHub, VS Code, npm">
 
-Git · Github · VS Code · npm
+Git · GitHub · VS Code · npm
 
 ---
 
