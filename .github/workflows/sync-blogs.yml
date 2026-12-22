@@ -1,0 +1,45 @@
+name: Sync Latest Blogs
+
+on:
+  schedule:
+    # 每日 09:00（UTC+8）兜底拉取，避免推送通知失败后主页长期滞后
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [blogs-updated]
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/sync-blogs.mjs
+      - .github/workflows/sync-blogs.yml
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sync latest posts from blogs README
+        run: node scripts/sync-blogs.mjs
+
+      - name: Commit README if changed
+        run: |
+          if git diff --quiet -- README.md README.zh-CN.md; then
+            echo "README already in sync"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.zh-CN.md
+          git commit -m "Sync latest blog posts from shengmaolin/blogs"
+          git push

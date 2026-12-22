@@ -6,6 +6,7 @@
 |------|------|
 | About / 关于我 | [about.md](about.md) |
 | Projects / 项目 | [projects.md](projects.md) |
+| Writing / 最新文章 | [writing.md](writing.md) |
 | Strengths / 个人优势 | [strengths.md](strengths.md) |
 | Stack / 技术栈 | [stack.md](stack.md) |
 | Activity / GitHub 动态 | [activity.md](activity.md) |

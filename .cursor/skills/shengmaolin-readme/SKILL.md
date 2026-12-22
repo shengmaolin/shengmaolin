@@ -1,7 +1,7 @@
 ---
 name: shengmaolin-readme
 description: >-
-  Maolin（盛茂林）双语 README / 个人页全流程：About、Projects、Strengths、Tech stack、
+  Maolin（盛茂林）双语 README / 个人页全流程：About、Projects、Latest writing、Strengths、Tech stack、
   GitHub activity、工作经历；按模块起草并语义对齐 EN/ZH。
   在写或同步 README、自我介绍、简历事实、项目卡片、技术栈、动态装饰，
   或按「Maolin 标准」交付 / 审查时使用。
@@ -37,6 +37,7 @@ Motto：`I can, I can, I can`。区块正文按模块文件维护，勿在本文
 |------|----------|------|
 | About | 人设、定位、motto、howIWork | [about.md](references/about.md) |
 | Projects | 公开仓库卡片、分类与 badge | [projects.md](references/projects.md) |
+| Writing | 最近文章列表、同步约定 | [writing.md](references/writing.md) |
 | Strengths | 个人优势、质量门槛 | [strengths.md](references/strengths.md) |
 | Stack | 技术栈偏好、选型 | [stack.md](references/stack.md) |
 | Activity | 动态、蛇图、stats、页脚视觉 | [activity.md](references/activity.md) |

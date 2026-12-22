@@ -137,6 +137,20 @@ A collection of React demos for exploring component patterns, state, and UI comp
 
 ---
 
+## ✍️ Latest writing
+
+<!-- BLOGS:START -->
+- [2026-12 · npm 与 npx：差别与常用场景](https://github.com/shengmaolin/blogs/blob/master/2026/12/npm-npx.md)
+- [2026-12 · Cursor MCP 实战：图片压缩——选型、排错、Skill 固化](https://github.com/shengmaolin/blogs/blob/master/2026/12/cursor_mcp-image-compress.md)
+- [2026-12 · 实用工具 · pixabay](https://github.com/shengmaolin/blogs/blob/master/2026/12/tools_pixabay.md)
+- [2026-12 · 实用工具 · caniuse](https://github.com/shengmaolin/blogs/blob/master/2026/12/tools_caniuse.md)
+- [2026-12 · 实用工具 · 图片在线压缩](https://github.com/shengmaolin/blogs/blob/master/2026/12/tools_image-compress.md)
+<!-- BLOGS:END -->
+
+<p align="center"><a href="https://github.com/shengmaolin/blogs"><b>See all posts →</b></a></p>
+
+---
+
 ## 💪 Strengths
 
 | Focus | Notes |
